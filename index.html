@@ -145,7 +145,7 @@
   "use strict";
 
   // ====== КОНФИГ (строки с BUILD: заменяет build.py) ======
-  var CONFIG = {"title": "Свой лимит на заправку", "text": "Сами решаете, сколько можно оплатить за раз: хоть полный бак, хоть ещё канистру", "bullets": [["chart_increasing", "Лимит задаёте сами в настройках Заправок"], ["round_pushpin", "Действует на всех АЗС в приложении"]], "option": {"name": "Свой лимит", "change": "Лимит на одну заправку задаёте сами"}, "exp": "8441", "num": 1, "mode": "fd"}; // BUILD:CONFIG
+  var CONFIG = {"title": "Заправка без лимита", "text": "Заправляйтесь через приложение на любую сумму, как на кассе: хоть полный бак, хоть ещё канистру", "bullets": [["coin", "Нет ограничений по сумме и литрам"], ["round_pushpin", "Действует на всех АЗС в приложении"]], "option": {"name": "Без лимита", "change": "Нет ограничений по сумме и литрам на одну заправку"}, "exp": "8441", "num": 1, "mode": "fd"}; // BUILD:CONFIG
   var WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbx3v1T7CSkNSMkcEmcGQNS4vGWEfNSBN48MLclG-OtVgiRrKa5Kv39-Ondq0DYyFEE/exec"; // BUILD:WEBHOOK
 
   var EXP = CONFIG.exp, VAR = CONFIG.num, MODE = CONFIG.mode;  // 'fd' — фейк-дор, 'svy' — опрос
@@ -316,7 +316,7 @@
       {v:'inside',label:'Всё равно иду на кассу за покупками'},
       {v:'other',label:'Другое',fixed:true}]},
     Q5:{ text:'Почему не платите через сервис «Заправки»?', hint:'Главная причина', shuffle:true, other:true, opts:[
-      {v:'h_limit',label:'Не хватает лимита на заправку'},
+      {v:'h_limit',label:'В сервисе есть лимит на сумму или объём топлива'},
       {v:'h_station',label:'Моей АЗС нет в сервисе'},
       {v:'h_price',label:'В сервисе дороже, чем на заправке'},
       {v:'h_cashback',label:'Кэшбэк в сервисе стал меньше'},
@@ -326,7 +326,7 @@
       {v:'unaware',label:'Не знал, что так можно'},
       {v:'other',label:'Другое',fixed:true}]},
     Q6:{ text:'Сталкивались ли вы с такими проблемами в сервисе?', hint:'Можно несколько', multi:true, shuffle:true, opts:[
-      {v:'h_limit',label:'Не хватило лимита на заправку'},
+      {v:'h_limit',label:'В сервисе есть лимит на сумму или объём топлива'},
       {v:'h_station',label:'Не нашёл свою АЗС'},
       {v:'h_price',label:'Литр был дороже, чем на заправке'},
       {v:'h_cashback',label:'Кэшбэк за заправку стал меньше'},
